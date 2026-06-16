@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Html Events</title>
+  </head>
+  <body style="background-color: #414141; color: aliceblue">
+    <h1>Events</h1>
+    <ul id="images">
+      <li>
+        <img
+          src="https://imgs.search.brave.com/DoWQCw6EcWxwv1EbPkSmvXJxJgDCY1zoPaFJCw60yrE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNTAx/MDU3NDY1L3Bob3Rv/L2hpbWFsYXlhLW1v/dW50YWlucy1jb3Zl/cmVkLWluLW1pc3Qt/YW5kLWZvZy5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9MmR5/Tk8wUWdyMHlCUGY2/TENFNmhvcGtuNTZ2/RkFMUFpqRkJJQ2dU/R3kwaz0"
+          alt="Nature Image"
+          width="200px"
+          id="nature"
+        />
+      </li>
+      <li>
+        <img
+          src="https://imgs.search.brave.com/M1TpCbdHSkowU82jn4jXXxmwwNILBmDdwZmLXQ3kZEM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzExLzY4LzkwLzY0/LzM2MF9GXzExNjg5/MDY0NTBfQTFDbTV6/bTlYbDk2V09vSGNP/VFR3NmpaWXUyM2s3/MHcuanBn"
+          alt="CUbe Image"
+          width="200px"
+          id="Cube"
+        />
+      </li>
+      <li>
+        <img
+          src="https://imgs.search.brave.com/6F-lEjl0x_-t6l4gg8Vkwlhoa8wbfRoBsmLNRfzUP0k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTAw/NTg1MzM2OC9waG90/by9jaGFuY2UtdG8t/Y2hhbmdlLXdpdGgt/Y3ViZXMuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPURDRnVM/UDBzZ2VmR051SmlU/RmVPVWZqS1ZraG5z/YWc0TWVFQ25PQ3E3/Z0E9"
+          alt="Change to Change Cube"
+          width="200px"
+          id="Change"
+        />
+      </li>
+      <li>
+        <a
+          href="https://www.google.com"
+          id="google"
+          target="_blank"
+          style="color: white"
+          >Google</a
+        >
+      </li>
+    </ul>
+  </body>
+  <script>
+    // document.getElementById('Cube').onclick= function (){
+    //     alert('this is cube')
+    // }
+
+    //there are three parameter 'click',function(){},false
+    // false is default to take if you write or not
+
+    // type, timeStamp, defaultPrevented
+    // target, toElement, srcElement, currentTarget
+    // clientX, clientY, screenX, screenY
+    // altKey, ctrlKey, shiftKey, keyCode
+
+    // event bubbling - false
+    // event capturing - true
+
+    // diff btwn true & false
+
+    // document.getElementById("images").addEventListener(
+    //   "click",
+    //   function (e) {
+    //     console.log("you clicked images");
+    //   },
+    //   false,
+    // );
+
+    // document.getElementById("Cube").addEventListener(
+    //   "click",
+    //   function (e) {
+    //     console.log("you click cube");
+    //     e.stopPropagation();
+    //   },
+    //   false,
+    // );
+
+    // document.getElementById('images').addEventListener('click',function(e){
+    //     console.log('you clicked images');
+
+    // },true)
+
+    // document.getElementById('Cube').addEventListener('click',function(e){
+    //     console.log("you click cube");
+    //     e.stopPropagation()
+
+    // },true)
+
+    // document.getElementById("google").addEventListener("click", function (e) {
+    //   e.preventDefault();
+    //   console.log("you clicked google link");
+    //   e.stopPropagation();
+    // });
+
+          // if you click on an image that image only will be removed. but if u click on the list all the images will be removed
+          
+    // document.querySelector('#images').addEventListener('click',function(e){
+    //   console.log(e.target.parentNode);
+    //   let removeIt = e.target.parentNode
+    //   removeIt.remove()
+    //   // removeIt.parentNode.removeChild(removeIt)
+      
+    // })
+
+    // condition check
+
+    document.querySelector('#images').addEventListener('click',function(e){
+      // console.log(e.target.tagName);
+      if (e.target.tagName === 'IMG'){
+        let removeIt = e.target.parentNode
+        removeIt.remove()
+      }
+      // let removeIt = e.target.parentNode
+      // removeIt.remove()
+      // removeIt.parentNode.removeChild(removeIt)
+      
+    })
+  </script>
+</html>

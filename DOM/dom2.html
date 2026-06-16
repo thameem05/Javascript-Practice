@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM-2</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <ul class="list">
+        <li>javascript</li>
+    </ul>
+</body>
+<script>
+    function addLanguage(lang) {
+       const li = document.createElement('li')
+    //    console.log(li);
+       li.innerHTML=`${lang}`
+       document.querySelector('.list').appendChild(li)
+    }
+    addLanguage('python')
+    addLanguage('typescript')
+
+    // optimized
+
+    function addOptLang (lang){
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(lang))
+        document.querySelector('.list').appendChild(li)
+    }
+    addOptLang('html')
+
+    // edit
+
+    const secondlang = document.querySelector("li:nth-child(2)")
+    // secondlang.innerHTML='c++'
+    const seLang = document.createElement('li')
+    seLang.textContent="C++"
+    secondlang.replaceWith(seLang)
+
+    // edit
+
+    const firstLang = document.querySelector("li:first-child")
+
+    firstLang.outerHTML = '<li>Java</li>'
+
+    //remove
+
+    const lastLang = document.querySelector("li:last-child")
+
+    lastLang.remove()
+
+</script>
+</html>

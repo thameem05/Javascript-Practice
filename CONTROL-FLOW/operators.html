@@ -1,0 +1,83 @@
+// Arithmatic opr(+,-,*,/,%,**)
+
+// Assignment opr((x=x+y)=(x+=y),(x=x=y)=(x-=y))
+
+// comperison opr(==,===,!=,!==,<,>,<=,>=)
+
+// logical opr (&&,||,!)
+
+//conditional opr(if,if-else,ternary)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators</title>
+</head>
+<body>
+    <h1>coditional operators</h1>
+    <p id="demo"></p>
+</body>
+<script>
+//if-else
+    // let age=17
+    
+    // let greet
+    
+    // if (age>=18){
+    //     greet="you are eligible";
+        
+    // }
+    // else{
+    //     greet="not eligible";
+        
+    // }
+    // document.getElementById("demo").innerHTML=greet
+
+
+//ternary
+// let age = 17
+// let vote=(age>=18) ? "eligible" : "not eligible"
+
+// document.getElementById("demo").innerHTML=vote
+
+// switch 
+
+let day;
+let date = new Date().getDay();
+
+switch(date){
+    case 0:
+        day="sunday";
+        break;
+
+    case 1:
+        day="monday";
+        break;
+
+    case 2:
+        day="tuesday";
+        break;
+
+    case 3:
+        day="wednesday";
+        break;
+
+    case 4:
+        day="thursday";
+        break;
+
+    case 5:
+        day="friday";
+        break;
+
+    case 6:
+        day="saturday";
+
+}
+
+document.getElementById("demo").innerHTML=day;
+
+</script>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async</title>
+</head>
+<body>
+    <h1>THe art of looking busy</h1>
+</body>
+<script>
+    // setTimeout(function(){
+    //     console.log("Thameem");       
+    // },2000)
+
+    // const myTimeout = function(){
+    //     console.log("Thameem");
+        
+    // }
+    // setTimeout(myTimeout,2000)
+
+    const newTimeout = function(){
+        document.querySelector('h1').innerHTML = "Tha art of looking busy"
+        document.querySelector("body").style.backgroundColor='#212121'
+        document.querySelector("body").style.color='#fff'
+
+    }
+    const newSet =  setTimeout(newTimeout,2000)
+   const button =  document.createElement("button")
+
+   button.id="btn"
+   console.log(button.id);
+   
+   const newCon = document.createTextNode('stop')
+   button.appendChild(newCon)
+
+   document.body.appendChild(button)
+
+   document.querySelector('#btn').addEventListener('click',function(){
+    clearTimeout(newSet)
+    console.log("Stopped");
+    
+   })
+
+
+</script>
+</html>
